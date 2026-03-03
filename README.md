@@ -16,10 +16,10 @@ Bu proje, **Python** ve **Pygame** kullanılarak geliştirilmiş, tamamen fizik 
 * **Kütüphane:** Pygame
 * **Mimari:** Modüler Yapı (Core, ui, main)
 * **Fizik Parametreleri:**
-    * **Yerçekimi İvmesi:** 0.5 birim
-    * **Sürtünme Katsayısı:** 0.99 birim
-    * **Fırlatma Gücü Çarpanı:** 0.5 birim
-    * **Hız Limiti (Velocity Clamp):** 60 birim
+    * **Yerçekimi İvmesi:** 0.5 
+    * **Sürtünme Katsayısı:** 0.99
+    * **Fırlatma Gücü Çarpanı:** 0.5
+    * **Hız Limiti (Velocity Clamp):** 60
 
 ### 🎮 Kurulum ve Çalıştırma
 
